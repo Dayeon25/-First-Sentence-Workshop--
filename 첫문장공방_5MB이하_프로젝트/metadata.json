@@ -1,0 +1,6 @@
+{
+  "name": "첫문장 공방 — 소설가 A to Z 교육 플랫폼",
+  "description": "소설가를 꿈꾸는 초보 작가를 위한 A to Z 단계별 커리큘럼, 핵심 역량 진단, 자격증 가이드, 실전 글쓰기 훈련 및 하루 1시간 루틴 게이미피케이션 플랫폼.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
